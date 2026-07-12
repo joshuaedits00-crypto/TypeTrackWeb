@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-bg: #0a0b0d;
+  --color-brand-card: #15171e;
+  --color-brand-border: #22252e;
+  --color-brand-accent: #3b82f6;
+  --color-brand-accent-hover: #2563eb;
+  --font-sans: "Inter", "Google Sans", system-ui, -apple-system, sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0b0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #22252e;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #0a0b0d;
+  color: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+}
+
+/* Custom animation for reload icon */
+@keyframes spin-once {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-once {
+  animation: spin-once 0.5s ease-out;
+}
